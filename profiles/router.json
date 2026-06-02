@@ -1,0 +1,8 @@
+{
+  "ports": {
+    "23": "\r\nUser Access Verification\r\n\r\nPassword: ",
+    "80": "HTTP/1.1 401 Unauthorized\r\nWWW-Authenticate: Basic realm=\"Netgear Wireless Router\"",
+    "443": "SSL_HANDSHAKE_ROUTER_CISCO"
+  },
+  "web": { "enabled": true, "port": 8081 }
+}

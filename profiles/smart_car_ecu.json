@@ -1,0 +1,14 @@
+{
+  "ports": {
+    "2222": "\r\n=== ECU CONTROL UNIT TERMINAL v4.11 ===\r\nAuthorization Required.\r\n\r\nUsername: ",
+    "2323": "\r\n=== CAN-BUS GATEWAY INTERFACE ===\r\n\r\nLogin: ",
+    "3500": "ERROR: UNHANDLED EXCEPTION IN CLUSTER NODE 0x4f\r\nUsername: ",
+    "1337": "\r\n=== INFOTAINMENT OS SHELL v2.0 ===\r\n\r\nPassword: ",
+    "1421": "\r\n=== TELEMATICS CONTROL UNIT (TCU) OVER-THE-AIR LINK ===\r\n\r\nChallenge Key: ",
+    "3133": "\r\n=== OBD-II DIAGNOSTICS INTERFACE (ISO 15765) ===\r\n👉 ENVIRO_READY\r\n> "
+  },
+  "web": {
+    "enabled": true,
+    "port": 8080
+  }
+}

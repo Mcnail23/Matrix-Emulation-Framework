@@ -1,0 +1,8 @@
+{
+  "ports": {
+    "22": "\r\nSSH-2.0-OpenSSH_9.2p1 Debian-2+deb12u2\r\n",
+    "139": "\r\n=== Microsoft Windows SMB NetBIOS Portal ===\r\n",
+    "445": "\r\n=== Windows Active Directory Directory Services ===\r\n"
+  },
+  "web": { "enabled": true, "port": 8082 }
+}

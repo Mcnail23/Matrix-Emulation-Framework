@@ -1,0 +1,18 @@
+{
+  "profiles": {
+    "smart_car_ecu": {
+      "name": "Automotive Telematics Control Unit v3.1",
+      "services": {
+        "ssh": {"port": 2222, "banner": "SSH-2.0-OpenSSH_7.4p1\r\n"},
+        "obd_custom": {"port": 3500, "banner": "CAN-ID-0x7DF-ACTIVE\r\n"}
+      }
+    },
+    "enterprise_router": {
+      "name": "Cisco Core Router ISR 4331",
+      "services": {
+        "telnet": {"port": 2323, "banner": "User Access Verification\r\nUsername: "},
+        "http": {"port": 8080, "banner": "HTTP/1.1 200 OK\r\nServer: Cisco-IOS\r\n\r\n"}
+      }
+    }
+  }
+}

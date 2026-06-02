@@ -1,0 +1,7 @@
+{
+  "ports": {
+    "5555": "Android Debug Bridge (adb) daemon listening matrix\n",
+    "8008": "Chromecast Home Cast Control API Link\n"
+  },
+  "web": { "enabled": false, "port": 0 }
+}

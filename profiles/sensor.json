@@ -1,0 +1,7 @@
+{
+  "ports": {
+    "502": "\r\n=== MODBUS/TCP INDUSTRIAL SENSOR INTEGRITY REGISTERS ===\r\n>",
+    "47808": "\r\n=== BACnet IP BUILDING AUTOMATION CONTROLLER ===\r\n> "
+  },
+  "web": { "enabled": false, "port": 0 }
+}
